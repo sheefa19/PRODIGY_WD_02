@@ -1,0 +1,120 @@
+/* ==============================
+   Global Styles
+============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+body {
+    background: #121212; /* Dark background */
+    color: #e0e0e0;
+    padding: 40px;
+}
+
+/* ==============================
+   Header
+============================== */
+.site-header {
+    text-align: center;
+    padding: 30px 20px 10px 20px;
+    background-color: #1f1f1f;
+    color: #ffffff;
+    border-bottom: 2px solid #219ebc;
+    margin-bottom: 30px;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+.site-header p {
+    margin: 5px 0 0 0;
+    font-size: 1em;
+    color: #8ecae6;
+}
+
+/* ==============================
+   Container
+============================== */
+.container {
+    max-width: 400px;
+    margin: auto;
+}
+
+/* ==============================
+   Gradient Circle
+============================== */
+.circle {
+    width: 250px;
+    height: 250px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* ==============================
+   Buttons
+============================== */
+.buttons {
+    margin-top: 25px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    background: #219ebc;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #023047;
+}
+
+/* ==============================
+   Laps
+============================== */
+#laps {
+    margin-top: 20px;
+    list-style: none;
+}
+
+#laps li {
+    background: #1f1f1f;
+    padding: 8px;
+    margin: 5px auto;
+    width: 60%;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+/* ==============================
+   Responsive
+============================== */
+@media(max-width: 500px){
+    .circle {
+        width: 200px;
+        height: 200px;
+        font-size: 28px;
+    }
+
+    #laps li {
+        width: 80%;
+    }
+}

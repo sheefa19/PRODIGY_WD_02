@@ -1,6 +1,4 @@
-/* ==============================
-   Global Styles
-============================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -10,14 +8,12 @@
 }
 
 body {
-    background: #121212; /* Dark background */
+    background: #121212; 
     color: #e0e0e0;
     padding: 40px;
 }
 
-/* ==============================
-   Header
-============================== */
+
 .site-header {
     text-align: center;
     padding: 30px 20px 10px 20px;
@@ -38,17 +34,12 @@ body {
     color: #8ecae6;
 }
 
-/* ==============================
-   Container
-============================== */
-.container {
+ .container {
     max-width: 400px;
     margin: auto;
 }
 
-/* ==============================
-   Gradient Circle
-============================== */
+
 .circle {
     width: 250px;
     height: 250px;
@@ -64,9 +55,7 @@ body {
     box-shadow: 0 0 20px rgba(0,0,0,0.4);
 }
 
-/* ==============================
-   Buttons
-============================== */
+
 .buttons {
     margin-top: 25px;
 }
@@ -87,9 +76,7 @@ button:hover {
     background: #023047;
 }
 
-/* ==============================
-   Laps
-============================== */
+
 #laps {
     margin-top: 20px;
     list-style: none;
@@ -104,9 +91,7 @@ button:hover {
     box-shadow: 0 0 5px rgba(0,0,0,0.3);
 }
 
-/* ==============================
-   Responsive
-============================== */
+
 @media(max-width: 500px){
     .circle {
         width: 200px;
